@@ -25,6 +25,10 @@ Hoy trabajo en **Xima Group**, donde combino desarrollo, automatización, soport
 - **Calidad y entrega:** Playwright, Vitest, pgTAP, GitHub Actions, Docker, Vercel, Netlify
 - **IA aplicada:** Claude Code, Codex, orquestación de agentes, generación de video con Google Flow y Veo
 
+## Idiomas
+
+Español (nativo) · Inglés (intermedio)
+
 ## Contacto
 
-[LinkedIn](https://www.linkedin.com/in/xavier-cuevas) · xavier.cuevas.xc@gmail.com
+[LinkedIn](https://www.linkedin.com/in/xavier-cuevas-327080245) · xavier.cuevas.xc@gmail.com
