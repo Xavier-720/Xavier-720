@@ -4,7 +4,7 @@
 
 Desarrollo aplicaciones web para problemas concretos de empresas. Antes de programar trabajé más de tres años en administración y contabilidad, así que conozco los sistemas de gestión también desde el lado de quien los usa.
 
-Hoy trabajo en **Xima Group**, donde combino desarrollo, automatización, soporte IT y contenido audiovisual para marketing, y sigo con proyectos propios y freelance.
+Hoy soy **Software Engineer en Xima Group**. También estoy a cargo de marketing y colaboro en soporte IT, y sigo con proyectos propios y freelance.
 
 ## Proyectos destacados
 
